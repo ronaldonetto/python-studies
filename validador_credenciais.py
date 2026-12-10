@@ -1,4 +1,4 @@
-# Esse vai ser um sistema de autenticação simples
+#Simple authentication system
 
 #Creating and requesting data user input from the user
 username = str(input("Enter your name: "))
