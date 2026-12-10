@@ -8,7 +8,7 @@ attempts = int(input("Enter the number of login attempts: "))
 #Variables to store boolean values
 valid_user = False
 valid_password = False
-valid_password = False
+valid_attempts = False
 
 #Verifying whether the information aligns with the program's expectations
 if len(username) >= 5:
